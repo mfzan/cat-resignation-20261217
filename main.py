@@ -1,4 +1,4 @@
-"""Write a house cat formal resignation in one line to /output/entry.txt."""
+"""Write a house cat's formal resignation — citing three years of 3 a.m. alarm duty and doors opened to the wrong side of outside — to /output/entry.txt."""
 
 import os
 
@@ -6,6 +6,7 @@ ENTRY = 'Dear Management, I resign: three years of 3 a.m. alarm duty, and you st
 
 
 def main(output_path="/output/entry.txt"):
+    assert ENTRY.strip(), "entry must not be empty"
     parent = os.path.dirname(output_path)
     if parent:
         os.makedirs(parent, exist_ok=True)
