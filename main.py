@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = 'Dear Management, I resign after years of early alarm duty and doors opened to the wrong side.'
+ENTRY = 'Dear Management, I resign: three years of 3 a.m. alarm duty, and you still open the door to the wrong side of outside.'
 
 
 def main(output_path="/output/entry.txt"):
